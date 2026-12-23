@@ -2,196 +2,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav - Personal Profile</title>
 
-<title>MR GAURAV</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+        .profile-card {
+            background: white;
+            width: 320px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
 
-body {
-  font-family: Arial, sans-serif;
-  background: #FFFFFF;
-  color: #222;
-}
+        .profile-card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #243b55;
+        }
 
-header {
-  padding: 20px;
-  text-align: center;
-  background: white;
-  box-shadow: 0 2px 10px #ddd;
-}
+        h1 {
+            color: #243b55;
+            margin-bottom: 10px;
+        }
 
-header h1 {
-  color: #1674df;
-  font-size: 28px;
-}
+        h3 {
+            color: #555;
+        }
 
-nav {
-  margin-top: 15px;
-}
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
 
-nav a {
-  color: #333;
-  text-decoration: none;
-  margin: 8px;
-  font-size: 14px;
-}
+        .instagram {
+            display: inline-block;
+            background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf);
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
 
-.hero {
-  text-align: center;
-  padding: 45px 20px;
-}
-
-.hero h2 {
-  margin-top: 20px;
-  font-size: 32px;
-}
-
-.hero h2 span {
-  color: #1674df;
-}
-
-.hero p {
-  margin-top: 10px;
-  color: #666;
-}
-
-.btn {
-  display: inline-block;
-  padding: 13px 28px;
-  margin-top: 20px;
-  background: #1674df;
-  color: white;
-  text-decoration: none;
-  border-radius: 30px;
-}
-
-/* MY PHOTO SECTION */
-
-.photo-section {
-  text-align: center;
-  padding: 25px 20px 45px;
-  background: white;
-}
-
-.photo-section h2 {
-  color: #1674df;
-  margin-bottom: 20px;
-}
-
-.photo-section img {
-  width: 280px;
-  max-width: 90%;
-  height: auto;
-  border-radius: 15px;
-  box-shadow: 0 5px 20px #ccc;
-}
-
-section {
-  padding: 45px 20px;
-  text-align: center;
-}
-
-section h2 {
-  color: #1674df;
-  margin-bottom: 20px;
-}
-
-.about, .contact {
-  background: #f5f8ff;
-}
-
-.skills p {
-  line-height: 2;
-}
-
-footer {
-  padding: 20px;
-  background: #222;
-  color: white;
-  text-align: center;
-}
-</style>
+        .instagram:hover {
+            opacity: 0.8;
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
-  <h1>MR GAURAV</h1>
+    <div class="profile-card">
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+        <img src="gaurav.jpg" alt="Gaurav Photo">
 
-<div class="hero" id="home">
+        <h1>Gaurav</h1>
 
-  <h2>Hello, I'm <span>Mr Gaurav</span></h2>
+        <h3>Web Designer</h3>
 
-  <p>Welcome To My Personal Website</p>
+        <p>
+            This is my personal profile.
+            I am a Web Designer and I love
+            creating beautiful websites.
+        </p>
 
-  <a href="#about" class="btn">Explore More</a>
+        <a class="instagram"
+           href="https://www.instagram.com/gk4678880/"
+           target="_blank">
+           Instagram @gk4678880
+        </a>
 
-</div>
-
-<!-- YOUR PHOTO BELOW PROFILE -->
-
-<div class="photo-section">
-
-  <h2>My Photo</h2>
-
-  <img src="gaurav.jpg" alt="Mr Gaurav">
-
-</div>
-
-<section class="about" id="about">
-
-  <h2>About Me</h2>
-
-  <p>
-    Hello! My name is Gaurav.
-    Welcome to my official website.
-    This is my personal space.
-  </p>
-
-</section>
-
-<section class="skills" id="skills">
-
-  <h2>My Skills</h2>
-
-  <p>
-    Creativity<br>
-    Technology<br>
-    Learning New Things<br>
-    Personal Growth
-  </p>
-
-</section>
-
-<section class="contact" id="contact">
-
-  <h2>Contact Me</h2>
-
-  <p>Connect with me on social media.</p>
-
-  <a href="https://instagram.com/"
-     class="btn">Instagram</a>
-
-</section>
-
-<footer>
-  © 2026 MR GAURAV | All Rights Reserved
-</footer>
+    </div>
 
 </body>
 </html>
